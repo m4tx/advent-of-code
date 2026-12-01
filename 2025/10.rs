@@ -110,7 +110,7 @@ fn part2(input: Input) -> i64 {
 
             let solver = Optimize::new();
             for btn in &buttons {
-                solver.assert(&btn.ge(0));
+                solver.assert(btn.ge(0));
             }
 
             for (joltage_idx, &joltage) in machine.joltages.iter().enumerate() {
@@ -120,7 +120,7 @@ fn part2(input: Input) -> i64 {
                         sum += &buttons[btn_idx];
                     }
                 }
-                solver.assert(&sum.eq(joltage as i64));
+                solver.assert(sum.eq(joltage as i64));
             }
 
             solver.minimize(&buttons.iter().fold(Int::from_i64(0), |acc, b| acc + b));

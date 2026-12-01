@@ -17,7 +17,7 @@ fn part1(input: Input) -> i64 {
     get_sorted_items(input)
         .last_chunk::<3>()
         .unwrap()
-        .into_iter()
+        .iter()
         .map(|(key, _count)| *key)
         .product()
 }
@@ -26,7 +26,7 @@ fn part2(input: Input) -> i64 {
     get_sorted_items(input)
         .first_chunk::<3>()
         .unwrap()
-        .into_iter()
+        .iter()
         .map(|(key, _count)| *key)
         .product()
 }
