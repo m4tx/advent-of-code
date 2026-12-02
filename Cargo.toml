@@ -2,7 +2,7 @@
 members = ["cli"]
 
 [workspace.dependencies]
-advent = { git = "https://github.com/rossmacarthur/advent", rev = "4e967935a14e563b57fc4017d9805c4b3386f666" }
+advent = { git = "https://github.com/rossmacarthur/advent", rev = "e0f68bc47914b77aa497af344c655af4f995b990" }
 anyhow = "1"
 argh = "0.1"
 curl = "0.4"
